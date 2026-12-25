@@ -1,0 +1,87 @@
+*,
+*:before,
+*:after {
+	box-sizing: inherit;
+}
+
+body {
+	background-color: rgb(43, 48, 50);
+	height: 100vh;
+	width: 100vw;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 40px;
+}
+
+nav {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+	margin-top: 20px;
+	color: white;
+}
+
+header {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	align-items: center;
+	justify-content: center;
+}
+
+h1 {
+	color: rgb(255, 255, 255);
+	font-family: Arial, sans-serif;
+}
+
+form {
+	display: flex;
+	gap: 10px;
+	width: 100%;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 20px;
+	color: rgb(255, 255, 255);
+	border-color: rgb(255, 255, 255);
+}
+
+.sort-genre {
+	color: white;
+}
+
+.games-container {
+	display: grid;
+	gap: 20px;
+	max-width: 1200px;
+	grid-template-columns: repeat(
+		auto-fill,
+		minmax(250px, 1fr)
+	);
+	margin: 0 auto;
+	padding: 20px;
+}
+
+.container {
+	display: block;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	justify-content: center;
+	margin-top: 20px;
+}
+
+.container h1 {
+	text-align: center;
+	justify-content: center;
+	font-family: Arial, sans-serif;
+	color: rgb(255, 255, 255);
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
