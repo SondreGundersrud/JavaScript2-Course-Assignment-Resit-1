@@ -8,3 +8,11 @@ export const REGISTER = `${BASE_URL}/auth/register`;
 export const ALL_GAMES = `${BASE_URL}/old-games`;
 export const SINGLE_GAME = `${BASE_URL}/old-games/<id>`;
 export const RANDOM_GAME = `${BASE_URL}/old-games/random`;
+
+// export class ApiError extends Error {
+// 	constructor(message, status) {
+// 		super(message);
+// 		this.name = "ApiError";
+// 		this.status = status;
+// 	}
+// }

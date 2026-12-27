@@ -4,3 +4,11 @@ Asked Gemini to summarize course assignment and format it to be read later on in
 I have not asked AI to generate any code, and it is aware of the AI Policy.
 I have asked Gemini to help me with a plan on how to make better priorities based on earlier feedback on my failed JS2 assignment, close to a typical Kanban styled plan. In my previous assignment I had difficulties to land on a set structure for my folders. I've asked for a simple visual representation on how I can do so.
 I have also questioned Gemini about Bootstrap, as to how I'm supposed to implement it to my code etc.
+
+# 26.12.26
+
+Asked VSC Copilot to point out mistakes done on my part in terms of styling, as there was content not showing. Turns out there were some logics that were colliding with each other, e.g. navigation bar was not showing and being pushed to the top due to the body { height: 100vh;}.
+
+# 27.12.26
+
+Asked VSC Copilot to review my loginUser function. Was pointed out that I was missing the method and body in the login request. AI also pointed out that I need to read the response as result.data.accessToken; because Noroff responses are wrapped in data.

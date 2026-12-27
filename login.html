@@ -10,8 +10,18 @@
 		<title>Document</title>
 	</head>
 	<body>
+		<header>
+			<nav>
+				<logo>Old Games</logo>
+				<ul>
+					<li>Home</li>
+					<li>Profile</li>
+					<li>Logout</li>
+				</ul>
+			</nav>
+		</header>
 		<h1>Login</h1>
-		<form id="login-form" class="container">
+		<form id="login-form">
 			<div>
 				<label for="username" class="form-label"
 					>Username</label
@@ -21,7 +31,7 @@
 					class="form-control"
 					id="username"
 					required />
-					<label for="password" class="form-label"
+				<label for="password" class="form-label"
 					>Password</label
 				>
 				<input
@@ -29,33 +39,10 @@
 					class="form-control"
 					id="password"
 					required />
-					<button type="submit" class="btn btn-primary">
-				Login
-			</button>
-			</div>			
-		</form>
-		<h1>Register new user</h1>
-		<form id="register-form" class="container">
-			<div>
-				<label for="username" class="form-label"
-					>Username</label
-				>
-				<input
-					type="text"
-					class="form-control"
-					id="username"
-					required />
-					<label for="password" class="form-label"
-					>Password</label
-				>
-				<input
-					type="password"
-					class="form-control"
-					id="password"
-					required />
-					<button type="submit" class="btn btn-primary">
-				Register
-			</button>
+				<button type="submit" class="btn btn-primary">
+					Login
+				</button>
 			</div>
+		</form>
 	</body>
 </html>
