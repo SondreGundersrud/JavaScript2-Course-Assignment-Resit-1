@@ -1,4 +1,5 @@
 import { SINGLE_GAME } from "../api/api.js";
+import { setGameImage } from "../image.js";
 
 const id = new URLSearchParams(window.location.search).get(
 	"id",
@@ -27,7 +28,7 @@ const container = document.querySelector(
 if (container && game) {
 	container.innerHTML = `
 		<article class="game-card">
-			<img class="game-image" src="${game.image?.url || ""}" alt="${game.name}" />
+			<img class="game-image" alt="${game.name}" />
 			<div class="game-description">
 				<h1>${game.name}</h1>
 				<p>Genre: ${game.genre}</p>
@@ -36,4 +37,6 @@ if (container && game) {
 			</div>
 		</article>
 	`;
+	const image = container.querySelector(".game-image");
+	setGameImage(image, game.image?.url);
 }

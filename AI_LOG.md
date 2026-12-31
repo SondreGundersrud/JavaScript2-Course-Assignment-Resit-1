@@ -18,3 +18,10 @@ Asked VSC Copilot to review my loginUser function. Was pointed out that I was mi
 Asked Gemini how to implement a replacement picture for when an image would not load. Learned of a small trick to place the the code above the rendering logic, as well as allowing it to not be overwritten by the default code. Having a replacement allowed the design to stay consistent.
 
 Asked VSC Copilot if "link.href = `index.html?id=${product.id}`;" from my exam could be used in my code, as I had forgotten how to open a new link to the game. this was confirmed, but had to be edited (naturally). Learned about "link.target = "\_blank";" and "link.rel = "noopener";"
+
+# 31.12.26
+
+Asked Gemini to point out any logical crashes with the styling as it was distracting me. Asked also to explain how I am supposed to only allow @stud.noroff.no accounts, as well as only allow username to use a-z letters and \_ etc. as valid username input.
+
+I've asked VSC Copilot if the sorting function on my previous assignments would be usable in this project, but it said it needed to modified to this repo in order to work.
+I've also asked if it could explain if the fallback image could be used in the game.html file, and it recommended that I used a separate .js file for this purpose. Learned that I can set on const in a .js file, and import said const to other files for shared usage.

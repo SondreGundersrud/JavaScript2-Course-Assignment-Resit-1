@@ -136,3 +136,15 @@ img {
 form a {
 	color: white;
 }
+
+.game-details-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
+	color: rgb(255, 255, 255);
+}
