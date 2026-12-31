@@ -12,3 +12,9 @@ Asked VSC Copilot to point out mistakes done on my part in terms of styling, as 
 # 27.12.26
 
 Asked VSC Copilot to review my loginUser function. Was pointed out that I was missing the method and body in the login request. AI also pointed out that I need to read the response as result.data.accessToken; because Noroff responses are wrapped in data.
+
+# 30.12.26
+
+Asked Gemini how to implement a replacement picture for when an image would not load. Learned of a small trick to place the the code above the rendering logic, as well as allowing it to not be overwritten by the default code. Having a replacement allowed the design to stay consistent.
+
+Asked VSC Copilot if "link.href = `index.html?id=${product.id}`;" from my exam could be used in my code, as I had forgotten how to open a new link to the game. this was confirmed, but had to be edited (naturally). Learned about "link.target = "\_blank";" and "link.rel = "noopener";"

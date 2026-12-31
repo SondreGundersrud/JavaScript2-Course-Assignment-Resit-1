@@ -7,7 +7,10 @@
 			content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="styles.css" />
 		<script type="module" src="js/pages/register.js"></script>
-		<title>Document</title>
+		<script
+			type="module"
+			src="./js/listeners/listeners.js"></script>
+		<title>Register</title>
 	</head>
 	<body>
 		<header>
@@ -21,27 +24,46 @@
 			</nav>
 		</header>
 		<h1>Register new user</h1>
-		<form id="register-form">
-			<div>
-				<label for="username" class="form-label"
-					>Username</label
-				>
+		<form id="form">
+			<div class="input-field">
+				<label for="username">Username</label>
 				<input
 					type="text"
-					class="form-control"
+					name="username"
+					placeholder="Jon_Doe"
 					id="username"
+					pattern="[a-zA-Z0-9_]+"
+					title="Username can only contain letters, numbers, and underscores"
 					required />
+				<div class="input-field">
+					<label for="email">Email</label>
+					<input
+						type="email"
+						placeholder="first.last@stud.noroff.no"
+						id="email"
+						required />
+				</div>
+				<div class="input-field">
 					<label for="password" class="form-label"
-					>Password</label
-				>
-				<input
-					type="password"
-					class="form-control"
-					id="password"
-					required />
-					<button type="submit" class="btn btn-primary">
-				Register
-			</button>
+						>Password</label
+					>
+					<input
+						type="password"
+						placeholder="Enter your password"
+						id="password"
+						required />
+				</div>
+				<p>
+					Already have an account?
+					<a href="login.html">Login here</a>
+				</p>
+				<button
+					type="submit"
+					id="register-button"
+					class="btn btn-primary">
+					Register
+				</button>
 			</div>
+		</form>
 	</body>
 </html>
