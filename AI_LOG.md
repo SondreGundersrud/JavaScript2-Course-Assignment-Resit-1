@@ -25,3 +25,7 @@ Asked Gemini to point out any logical crashes with the styling as it was distrac
 
 I've asked VSC Copilot if the sorting function on my previous assignments would be usable in this project, but it said it needed to modified to this repo in order to work.
 I've also asked if it could explain if the fallback image could be used in the game.html file, and it recommended that I used a separate .js file for this purpose. Learned that I can set on const in a .js file, and import said const to other files for shared usage.
+
+# 01.01.27
+
+Asked VSC Copilot to review my code regarding login/register etc, after seeing multiple errors after inspection of the website. Saw that the listener.js already has a dupe which makes a lot of fuzz. I've been recommended to cut down on pages and I agree. I've started to lose track of where my code is for now. Further debugging was needed, and the lack of several if statements were required for the login to correctly redirect over to the index.html file.

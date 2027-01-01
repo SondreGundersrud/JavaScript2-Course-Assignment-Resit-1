@@ -11,27 +11,19 @@ export async function loginUser(credentials) {
 	});
 
 	const result = await response.json();
-	const { accessToken, ...profile } = result.data;
-
-	console.log(result);
-
-	if (!accessToken) {
-		throw new Error("No access token found.");
-	}
 
 	if (!response.ok) {
-		throw new Error(result.message || "Login failed");
+		throw new Error(result.errors?.[0]?.message || result.message || "Login failed");
 	}
 
-	if (accessToken) {
-		localStorage.setItem("accessToken", accessToken);
-		localStorage.setItem("profile", JSON.stringify(profile));
-		return profile;
-	} else {
-		throw new Error(
-			"Login successful, but no access token received.",
-		);
+	const { accessToken, ...profile } = result.data || {};
+	if (typeof accessToken !== "string" || !accessToken) {
+		throw new Error("Login successful, but no access token received.");
 	}
+
+	localStorage.setItem("accessToken", accessToken);
+	localStorage.setItem("profile", JSON.stringify(profile));
+	return profile;
 }
 
 export async function logoutUser() {
@@ -59,5 +51,30 @@ export async function registerUser(credentials) {
 		throw new Error(result.message || "Registration failed");
 	}
 
-	return result.data;
+	return result.accessToken;
+}
+
+const logoutButton = document.querySelector(
+	"#logout-button",
+);
+
+if (logoutButton) {
+	logoutButton.addEventListener("click", logoutUser);
+}
+
+const registerButton = document.querySelector(
+	"#register-button",
+);
+
+if (registerButton) {
+	registerButton.addEventListener("click", async (event) => {
+		event.preventDefault();
+		const username = document.querySelector("#username").value;
+		const password = document.querySelector("#password").value;
+		try {
+			await registerUser({ username, password });
+		} catch (error) {
+			console.error(error);
+		}
+	});
 }

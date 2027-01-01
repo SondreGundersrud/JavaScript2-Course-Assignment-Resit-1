@@ -112,17 +112,17 @@ form {
 	color: rgb(255, 255, 255);
 }
 
-#form {
+.form {
 	gap: 16px;
 }
 
-#form .input-field {
+.form .input-field {
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
 }
 
-#form p {
+.form p {
 	margin: 0;
 }
 

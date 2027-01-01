@@ -1,6 +1,8 @@
 import { ALL_GAMES } from "../api/api.js";
 import { setGameImage } from "../image.js";
+import { requireLogin } from "../auth.js";
 
+const genreSelect = document.querySelector("#genre");
 const gamesContainer = document.querySelector(
 	".games-container",
 );
@@ -65,8 +67,6 @@ function displayGames(games) {
 	});
 }
 
-const genreSelect = document.querySelector("#genre");
-
 async function sort() {
 	try {
 		const games = await fetchAllGames();
@@ -90,4 +90,6 @@ async function sort() {
 	}
 }
 
-sort();
+if (requireLogin()) {
+	sort();
+}
